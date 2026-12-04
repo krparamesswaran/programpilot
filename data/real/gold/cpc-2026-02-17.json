@@ -1,0 +1,67 @@
+{
+  "decisions": [
+    "Schedule active projects for a yearly presentation to the CPC",
+    "Close the Collaboration Space rename issue",
+    "Close the Get Involved page issue",
+    "Move the security posture policy to the security WG and close it here"
+  ],
+  "actions": [
+    {
+      "task": "Follow up to clarify what Copilot agent mode would do and for whom",
+      "owner": "Claudio",
+      "due": ""
+    },
+    {
+      "task": "Open a new issue listing where Collaboration Space needs to be renamed",
+      "owner": "Kate",
+      "due": ""
+    },
+    {
+      "task": "Finalize the default project TSC charter suggestion in the working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Add the perspective charter review to the list in #1708",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Get board approval for the voting member tiers change",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Close the moment deprecation issue",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Close the Dojo at-large status issue",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Review and approve the Code of Conduct version PR",
+      "owner": "Tobie",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Copilot agent mode is not in the default plan and may add costs",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Unresolved charter question on project TSC requirements, including risk of appointments for ever",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Voting member tiers change blocked until board approval",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

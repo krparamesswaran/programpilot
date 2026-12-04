@@ -1,0 +1,47 @@
+{
+  "decisions": [],
+  "actions": [
+    {
+      "task": "Book guests for the AI podcast",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Find a co-chair for the bundler WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Remove the ecosystem report WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Work on GOVERNANCE.md guidance in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Update the annual project presentations table in the documentation",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Present to the CPC",
+      "owner": "Electron team",
+      "due": ""
+    },
+    {
+      "task": "Continue the Collab Space to Working Group rename",
+      "owner": "Kate",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Bundler WG has little time to run and needs a co-chair",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

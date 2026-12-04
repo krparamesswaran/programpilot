@@ -1,0 +1,30 @@
+{
+  "decisions": [
+    "Approve the perspective charter",
+    "Approve the vis.gl charter",
+    "Approve the NativeScript charter"
+  ],
+  "actions": [
+    {
+      "task": "Review the project charter template simplifications PR",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Discuss GOVERNANCE.md guidance in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Email impact projects about annual presentations",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Complete the two missing collab space name changes",
+      "owner": "UNASSIGNED",
+      "due": ""
+    }
+  ],
+  "risks": []
+}

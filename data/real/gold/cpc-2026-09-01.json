@@ -1,0 +1,44 @@
+{
+  "decisions": [
+    "Replace Claudio with Sean Larkin for the webpack CPC seat"
+  ],
+  "actions": [
+    {
+      "task": "Find a new leader for the ecosystem report WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Archive the package vulnerability WG and remove it from the list",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Bring the CRA stewardship plan back to the security group and board",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Use the MITRE API to list advisories and agree on the final CNA architecture",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Work on GOVERNANCE.md guidance in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Ecosystem report WG has no leader",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "CRA begins Sept 11 and the stewardship arrangement is still being worked out",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

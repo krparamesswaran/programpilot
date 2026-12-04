@@ -1,0 +1,40 @@
+{
+  "decisions": [
+    "Close the ecosystem report WG",
+    "Working group updates section added to the agenda template and closed"
+  ],
+  "actions": [
+    {
+      "task": "Find someone to drive the AI WG podcast",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Close the ecosystem report WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Discuss GOVERNANCE.md guidance in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Schedule the Open.vis annual presentation next",
+      "owner": "UNASSIGNED",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "AI WG low attendance with calls cancelled and the podcast stalled without an owner",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Asia-Pacific TC39 host for next year still pending",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

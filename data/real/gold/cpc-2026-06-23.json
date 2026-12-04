@@ -1,0 +1,39 @@
+{
+  "decisions": [
+    "Close and archive the package vulnerability WG"
+  ],
+  "actions": [
+    {
+      "task": "Close the Ecosystem Report WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Close and archive the package vulnerability WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Work on GOVERNANCE.md guidance in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Give a project update to the CPC",
+      "owner": "jQuery team",
+      "due": "July 7"
+    },
+    {
+      "task": "Discuss the axios security incident",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Ecosystem Report WG closure has no owner and is waiting for someone to pick it up",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

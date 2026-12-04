@@ -1,0 +1,46 @@
+{
+  "decisions": [
+    "Remove the Copilot agent mode agenda label until more context on costs and benefits",
+    "Continue policy outreach ad hoc and close the batched policy updates issue",
+    "Base the perspective charter on the newer charter template"
+  ],
+  "actions": [
+    {
+      "task": "Email impact projects or file issues to schedule annual presentations",
+      "owner": "Robin",
+      "due": ""
+    },
+    {
+      "task": "Come back with updated charters",
+      "owner": "Chris",
+      "due": ""
+    },
+    {
+      "task": "Implement the Collaboration Space rename",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Add how to become a maintainer to the perspective GOVERNANCE.md",
+      "owner": "UNASSIGNED",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Pending charter approvals blocked waiting on Chris's updated charters",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Enabling Copilot agent mode carries cost risk",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Code of Conduct version change waiting on LF review",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

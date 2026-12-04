@@ -1,0 +1,42 @@
+{
+  "decisions": [],
+  "actions": [
+    {
+      "task": "Double check and merge the new project stages PR",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Do outreach on Slack to get pending charters approved in a meeting",
+      "owner": "Kate",
+      "due": ""
+    },
+    {
+      "task": "Add collab wording change and move voting tiers for board approval",
+      "owner": "UNASSIGNED",
+      "due": "end of feb"
+    },
+    {
+      "task": "Finish the GitHub readme for the Get Involved guide",
+      "owner": "UNASSIGNED",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Code of Conduct version PR waiting on Tobie",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Code of Conduct plan remaining items blocked waiting on 3.0 upgrade and Tobie",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Onboarding checklist update blocked waiting on 3.0 upgrade and Tobie",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

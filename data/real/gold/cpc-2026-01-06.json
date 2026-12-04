@@ -1,0 +1,56 @@
+{
+  "decisions": [
+    "Create an issue to discuss alternative names for collaboration space",
+    "Rename section 6 of the CPC charter, merged in meeting",
+    "Pass the AI-assisted development question to the AI collab space"
+  ],
+  "actions": [
+    {
+      "task": "Propose changes in the issue for applying the new project stages",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Prod folks to get the GeoDa charter done",
+      "owner": "Kate",
+      "due": ""
+    },
+    {
+      "task": "Create an issue to discuss alternative names for collaboration space",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Review the suggested voting member tier changes and make required updates",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Review whether the security posture policy duplicates security collab space work and close if so",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Review whether the Code of Conduct version concerns were resolved and note it",
+      "owner": "Ben",
+      "due": ""
+    },
+    {
+      "task": "Discuss the Get Involved page in next week's working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "GeoDa charter still pending approval",
+      "owner": "Kate",
+      "mitigation": ""
+    },
+    {
+      "risk": "Charter requirements work stalled until it is clear how Tobie wants to track and finish it",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}

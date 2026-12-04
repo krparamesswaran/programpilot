@@ -1,0 +1,39 @@
+{
+  "decisions": [
+    "Review working group updates every CPC call"
+  ],
+  "actions": [
+    {
+      "task": "Discuss GOVERNANCE.md guidance in a working session",
+      "owner": "UNASSIGNED",
+      "due": "next week"
+    },
+    {
+      "task": "Discuss annual project presentation scheduling next time",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Add working group updates to the meeting minutes template",
+      "owner": "UNASSIGNED",
+      "due": ""
+    },
+    {
+      "task": "Decide whether to close the package vulnerability WG or fold it into the security WG",
+      "owner": "UNASSIGNED",
+      "due": ""
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Package Vulnerability WG is stagnant, last met July 2021",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    },
+    {
+      "risk": "Some working groups are not active, which is poor optics",
+      "owner": "UNASSIGNED",
+      "mitigation": ""
+    }
+  ]
+}
