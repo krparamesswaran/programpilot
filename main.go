@@ -199,6 +199,16 @@ func cmdEval(args []string) error {
 			if err := json.Unmarshal(goldBytes, &gold); err != nil {
 				return fmt.Errorf("bad gold label %s: %w", base, err)
 			}
+			for _, a := range gold.Actions {
+				if strings.TrimSpace(a.Task) == "" {
+					return fmt.Errorf("%s: empty action label, fill it or delete the row", base)
+				}
+			}
+			for _, r := range gold.Risks {
+				if strings.TrimSpace(r.Risk) == "" {
+					return fmt.Errorf("%s: empty risk label, fill it or delete the row", base)
+				}
+			}
 			text, _ := os.ReadFile(f)
 			pred, _, err := ExtractNotes(engines[name], base, string(text))
 			if err != nil {

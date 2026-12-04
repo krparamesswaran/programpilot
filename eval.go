@@ -36,14 +36,19 @@ func tokens(s string) map[string]bool {
 	for _, w := range strings.FieldsFunc(strings.ToLower(s), func(r rune) bool {
 		return !(r >= 'a' && r <= 'z' || r >= '0' && r <= '9')
 	}) {
-		if !stop[w] && len(w) > 1 {
+			if !stop[w] && len(w) > 1 && !allDigits(w) {
 			out[w] = true
 		}
 	}
 	return out
 }
 
-// similar is token overlap (Jaccard) between two descriptions.
+func allDigits(w string) bool {
+	return strings.Trim(w, "0123456789") == ""
+}
+
+// similar is the overlap coefficient: shared tokens over the shorter description's tokens.
+// Jaccard penalized correct predictions that add context such as issue numbers.
 func similar(a, b string) float64 {
 	ta, tb := tokens(a), tokens(b)
 	inter := 0
@@ -52,11 +57,10 @@ func similar(a, b string) float64 {
 			inter++
 		}
 	}
-	union := len(ta) + len(tb) - inter
-	return ratio(inter, union)
+	return ratio(inter, min(len(ta), len(tb)))
 }
 
-const matchThreshold = 0.35
+const matchThreshold = 0.5
 
 // normOwner treats a blank owner as UNASSIGNED and drops a leading @.
 func normOwner(s string) string {
@@ -67,8 +71,9 @@ func normOwner(s string) string {
 	return s
 }
 
+// sameOwner compares first names, so "Ben" matches "Ben Sternthal".
 func sameOwner(a, b string) bool {
-	return strings.EqualFold(normOwner(a), normOwner(b))
+	return strings.EqualFold(strings.Fields(normOwner(a))[0], strings.Fields(normOwner(b))[0])
 }
 
 // match greedily pairs each gold item with its most similar unused prediction.
