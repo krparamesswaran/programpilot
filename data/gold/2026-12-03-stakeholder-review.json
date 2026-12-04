@@ -1,0 +1,6 @@
+{"decisions":["Email delivery is the top priority for the next release"],
+ "actions":[
+  {"task":"Confirm the cohort start date with the team leads","owner":"Meera","due":"Monday"},
+  {"task":"Send the leads a short survey on report usefulness","owner":"Param","due":"EOW"}],
+ "risks":[
+  {"risk":"If email slips again team leads keep sharing screenshots and adoption stalls","owner":"Param","mitigation":""}]}

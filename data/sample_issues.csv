@@ -1,0 +1,11 @@
+Issue key,Summary,Status,Assignee,Due date,Priority,Blocked by
+SEN-1,Define severity rubric for risk ranking,Done,Param,2026-11-10,High,
+SEN-2,Build hand-labeled evaluation set (50 risks),Done,Param,2026-11-14,High,SEN-1
+SEN-3,Add past-incident research to mitigation prompts,In Progress,Param,2026-11-28,High,SEN-2
+SEN-4,SendGrid email delivery of finished reports,To Do,Asha,2026-12-05,Medium,SEN-6
+SEN-5,Regression check: rerun eval set on every prompt change,In Progress,Ravi,2026-11-25,High,SEN-3
+SEN-6,Verify sender domain for SendGrid,To Do,,2026-12-01,Medium,
+SEN-7,Prompt injection guardrail for uploaded risk registers,In Review,Ravi,2026-12-10,High,
+SEN-8,Usage logging for adoption metrics,Done,Param,2026-11-20,Medium,
+SEN-9,Onboard second cohort of student teams,To Do,Meera,2026-12-12,Medium,SEN-4
+SEN-10,Streamlit UI: show confidence per risk ranking,To Do,,2026-12-15,Low,SEN-5

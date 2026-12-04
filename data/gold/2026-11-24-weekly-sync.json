@@ -1,0 +1,9 @@
+{"decisions":["Keep the 3-level severity rubric and revisit after the regression check runs"],
+ "actions":[
+  {"task":"Wire the regression check so every prompt change reruns the eval set","owner":"Ravi","due":"Friday"},
+  {"task":"Share the past-incident prompt draft with the team","owner":"Param","due":"Wednesday"},
+  {"task":"Make the DNS change to verify the SendGrid sender domain","owner":"UNASSIGNED","due":""}],
+ "risks":[
+  {"risk":"Email delivery slips past Dec 5 if the sender domain is not verified this week","owner":"UNASSIGNED","mitigation":"Ship download-only first"},
+  {"risk":"Second cohort start on Dec 12 depends on email delivery working","owner":"UNASSIGNED","mitigation":""},
+  {"risk":"Low severity agreement between model and labels on supply risks","owner":"UNASSIGNED","mitigation":""}]}

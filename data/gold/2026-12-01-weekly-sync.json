@@ -1,0 +1,8 @@
+{"decisions":["Past-incident research ships before any new UI work"],
+ "actions":[
+  {"task":"Make the DNS change for the sender domain","owner":"Asha","due":"Dec 3"},
+  {"task":"Update the onboarding guide for the second cohort","owner":"Param","due":"Friday"}],
+ "risks":[
+  {"risk":"Regression check blocked until the past-incident prompt lands","owner":"UNASSIGNED","mitigation":""},
+  {"risk":"Prompt injection guardrail still in review while student teams upload their own registers","owner":"Ravi","mitigation":""},
+  {"risk":"Nobody owns the confidence display in the UI","owner":"UNASSIGNED","mitigation":"Parked until January"}]}
